@@ -7,7 +7,7 @@ Python・AIを学びながら、個人開発に取り組んでいます。
 
 Currently learning Python and AI, with an interest in building practical, user-focused applications.
 
-## Languages & Tools
+## 使用技術・ツール
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flet](https://img.shields.io/badge/Flet-7952B3?style=flat-square)
@@ -20,7 +20,7 @@ Currently learning Python and AI, with an interest in building practical, user-f
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
 
 
-## Featured Project
+## 個人開発プロジェクト
 
 ### [honmitsu. — 本、みつけた。](https://github.com/mariekitada/honmitsu./)
 
@@ -33,13 +33,13 @@ Currently learning Python and AI, with an interest in building practical, user-f
 
 [Repository](https://github.com/mariekitada/honmitsu./) · [Release v1.0.0](https://github.com/mariekitada/honmitsu./releases/tag/v1.0.0)
 
-## Currently Learning
+## 現在の学習内容
 
 - Pythonの基礎・応用
 - ソフトウェア開発
 - Git・バージョン管理
 
-## Areas of Interest
+## 関心のある技術分野
 
 - アプリケーション開発
 - Webアプリケーション開発
