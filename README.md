@@ -35,12 +35,15 @@ Currently learning Python and AI, with an interest in building practical, user-f
 
 ## 現在の学習内容
 
-- Pythonの基礎・応用
-- ソフトウェア開発
-- Git・バージョン管理
+- Pythonの実践的な活用
+- データ分析・データ可視化
+- データ処理・集計
 
 ## 関心のある技術分野
 
-- アプリケーション開発
 - Webアプリケーション開発
-- AI・業務自動化
+- バックエンド開発
+- データ分析・データ可視化
+- AI活用・業務自動化
+- UI/UXデザイン
+- 個人開発・サービス開発
